@@ -2,23 +2,23 @@ Origin: FellowshipNAS
 Label: FellowshipNAS
 Suite: trixie
 Codename: trixie
-Version: 0.4.0
-Date: Sat, 21 Nov 2026 16:46:41 GMT
+Version: 0.5.0
+Date: Thu, 10 Dec 2026 23:24:23 GMT
 Architectures: amd64 all
 Components: main
 Description: FellowshipNAS updates for Debian trixie
 MD5Sum:
- fe431c54c2bb929f5db2214f81371735             4660 main/binary-all/Packages
- 42f265bba9b715272f1e9991aee52760             1433 main/binary-all/Packages.gz
- 706584c5423c60afecf952c9a7c1f1ac             6528 main/binary-amd64/Packages
- 0f75487877dc35fc22679d316771b8a0             1896 main/binary-amd64/Packages.gz
+ f6b4e1d099fb8419f15d3e964f33be09             6990 main/binary-all/Packages
+ 5082b44d934c98d5447ffb6897d5fb13             1759 main/binary-all/Packages.gz
+ 841c16c6d7ff12c44b200921d9aa3ecb             9802 main/binary-amd64/Packages
+ 111510e3133163734735319510421317             2348 main/binary-amd64/Packages.gz
 SHA256:
- af97c94b4564bfafb644d22d62df85075d02cdb6b9c7831eda8a0363718bcec8             4660 main/binary-all/Packages
- 0c3017bbd6c2dd9da778bf47525d3810df0c807edefc0349de1341e3f056ae36             1433 main/binary-all/Packages.gz
- d7f5e65c3966eeb8ed0b3ad521330ec36f399127dbff81e1a9bbe2e745a23f71             6528 main/binary-amd64/Packages
- 2167c10ce2945fab234762420c0447ccba53e4223d8d8faa963269e3ea4b4ea4             1896 main/binary-amd64/Packages.gz
+ c845b70f0384567a1f7a8413bbafe2457ff3881aa0d998243f18c9fa60d2c3f3             6990 main/binary-all/Packages
+ ab30ecf307b6ee27eb18ce379bb67b94ba9df2f14b7a4122584e3e641123d6a6             1759 main/binary-all/Packages.gz
+ 3adfc7242ec8caa6abe1542d49d435183876e6eba888b827638eb5ef8a416da3             9802 main/binary-amd64/Packages
+ 931197a7a7f047e86ef1fc1c939cd8ac8fc2b8d5b0b72e99bc5eb8fe090a197e             2348 main/binary-amd64/Packages.gz
 SHA512:
- af7ddb1acd14a5a3fafeb72f575f31aa67a590f457ddb9631f219d5cd67e2a721d36e06a149a99d9e8c29e2ec8b810dae12472f19521cba93c175e6c3b622b46             4660 main/binary-all/Packages
- 314bc6e87e70b0d0cb302e8dd3db8c786b860e186c8f474ee27d93902005560cf8ed94e9a25cf88373f22870172a1494d5d82cafc9f2defce62b13e0eb892702             1433 main/binary-all/Packages.gz
- d4c8d449afa5cf32a5ab8859262fd4286724f5fd8e4d856008f5b9e460a8c52faa6ec31b76cd7a4f71da4f5570ffd74745d048fd7f1f49ca8085dc06bfec8d9a             6528 main/binary-amd64/Packages
- 1a7beae6c3bb8aba474359c0cad6792e1126c62dac87be17e63343a71911eaaf91293989ae06aa32bcf855bada1cd9325fc8a36cdc418ac8e1733871dbfe4d8b             1896 main/binary-amd64/Packages.gz
+ 63524e28144096a371b4ce6f8ca144dd1adfdf42e238368196e492986ab265fb7b06177e3fd4e5bc434d205291816057c90b1c7d4febd047a44be98e55007613             6990 main/binary-all/Packages
+ 93e349cb969bedd41fff0ef94b3bd7b418d5282d7b00a0d17646f84c12f37d99e3fdb8818d78c505e3e68571ace72c3f450934fc504a24a3785cfa5d59997fe0             1759 main/binary-all/Packages.gz
+ 24fc25b781b1de3fa4dd99b96956689e25137f2e152dfe249d8dfe6ab0a8fc500c30dde4ae73c631f10ebe5a35cfd0853ce9bfd1e718e8e0a2fa428ebb8ed4ae             9802 main/binary-amd64/Packages
+ a87e5358f443cee6260b4333e54d14ca78c6140e7dfcb81a99b43326e170d743869ae259aec4889fab80c6d5e00bdd9206b652c554ab28f0d7c9793008314d6a             2348 main/binary-amd64/Packages.gz
