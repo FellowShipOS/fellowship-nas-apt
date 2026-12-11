@@ -5,39 +5,39 @@ Origin: FellowshipNAS
 Label: FellowshipNAS
 Suite: trixie
 Codename: trixie
-Version: 0.5.1
-Date: Fri, 11 Dec 2026 18:23:01 GMT
+Version: 0.5.2
+Date: Fri, 11 Dec 2026 22:41:13 GMT
 Architectures: amd64 all
 Components: main
 Description: FellowshipNAS updates for Debian trixie
 MD5Sum:
- 26a6de2898fc22d43bf7e7f92b756df1             9320 main/binary-all/Packages
- 9e636064cfb609b24daa5171595a1b9f             2090 main/binary-all/Packages.gz
- 6675841de95f0086f5d2d242e65d71a8            13076 main/binary-amd64/Packages
- f9e2ce5c3c35c507dd0573b402e45600             2786 main/binary-amd64/Packages.gz
+ 5979eb03d5ebee56f985104fd29a5d6e            11650 main/binary-all/Packages
+ d5f50eb041af800cfdbd97ecd2228966             2411 main/binary-all/Packages.gz
+ 4ab5ba57251a6d1576288212c1f05f79            16350 main/binary-amd64/Packages
+ 1ac0a6e64232f305ecc8604515bccbf4             3219 main/binary-amd64/Packages.gz
 SHA256:
- 992e7106bc614863c04927a3bd0119c8a4d41f9a8a496412a97e59ce55dcafb7             9320 main/binary-all/Packages
- 463c6934c89005e3df5ad8954a845e6a7e75fd15092b5372c8785821f362b3bd             2090 main/binary-all/Packages.gz
- 024caa2d74f9d62aefa6ac437905ad64134569afd1d5bcfdef7131512af9c2b6            13076 main/binary-amd64/Packages
- 6a020c4958a4009669c7fb32b9c3445c8d70eb2b5a57b479b2197754f932cb5d             2786 main/binary-amd64/Packages.gz
+ 2a80a106733a22f7f9ee452c55b4e6cf1dfb45181b988ac8a688c3c7ac508410            11650 main/binary-all/Packages
+ c717291bae95cf4ef3917bbdac6c8de3f02e2af1abe9758c37197d32976ed2d2             2411 main/binary-all/Packages.gz
+ 5f81fe2e080083ac1ca23cfd1b1017b7dbaa135b17e5468461ea3d38138bec88            16350 main/binary-amd64/Packages
+ 34e3fe23da9fd115b42fe3e8d6338b6eeb109ba4a42743e4fa8d63c90fc1da8c             3219 main/binary-amd64/Packages.gz
 SHA512:
- 157bdc31127c11663dbbd59fdef12e488f8155bbfe8f89f6cd008c94a15e902539a316c6eda3ca74d88132ac8c6e703ad55e1fb75d51c007b3a6cb475dd93038             9320 main/binary-all/Packages
- 1cd01067d4843a235d7daa1b6cab29fe66834b37fd12736b4e3e4fcd0526745a6d479864e343e448e1223d3b3a5076b4804ddd99e8438cbe110d9d81395953ab             2090 main/binary-all/Packages.gz
- 0794864fad0e972c30fe3e45e4ffd7676e4e66c1d25913ee1baee0b6b279640e27fdc39bbfcdd07b94879ce2e2cf9c6e828d9c9110bb2cc5fede24fb439328a0            13076 main/binary-amd64/Packages
- 77e5c37d5d1d21da40c51783e7a4305c4eec2c7092750c075a30dd66dd2659e9016112e9a3daef28b6718c30ae0c083aedfc5635e812318a3913bce9a0b4acd9             2786 main/binary-amd64/Packages.gz
+ 26ffe144b45947c9c74f9e7d1c1f7b8445bed24a79d46470728809bffd325c031ac67c66c025b9bfe27ef888bd61810a5221d79a702a23e5e666a2a99ef6893a            11650 main/binary-all/Packages
+ 4c36b5e1d258a74673450003e7ae25163c5c233f3bcd1ff50a61ec7aee0545802e53f98105a9c6aa47bad23b65ce0e64d978c7141beb0a080f879f63235d15ff             2411 main/binary-all/Packages.gz
+ 34654d395a25ec43fde9127a6ff0b1acace9ca9d6796c855c0729f1d6c44d33662e62fb96a31a48dc47e874f755f25a826a68a937b45daf0c20c1e6228ae0b2f            16350 main/binary-amd64/Packages
+ 229cd7d38f2f06598c085aee2f60ad8b6abf5824eee4bb6c701f48e8a0a5f503e1d38d016530d876d905f13f5f034e1e199ef824a4c469e876f3642dea87e9cd             3219 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEaSPtB0AyltxVW0W9U6oww+9ge6QFAmscP4UACgkQU6oww+9g
-e6Q2zBAAtk2nR8LzkoKh59uUXtNAEVAqFp0NeElK44d7hsp21cwjf8qgCKeb0Shc
-/7NAbvJgRZiFiOrcEVBV+ZVNj9RVz1opGZQUffH1yZm7S2AWc4ug0aL3tTiX6HuQ
-/iZ4Wnew4z1kMUIi9KBM6R4eZaS7YKdLgncURRleIEEJaacB6wn20lcOSlQ0eEMJ
-K9oPXAxpxBKZmZ7RyaUUTXsyfvzxwjUKr9UbQ82tkI93JCEWdpO4/UVnmQ7d+1Au
-e7/eAXZA8g/86sE59JXObGk4Oc37gROw8ckRoHYSVQgTD/aEG9giqFEPoARm76eI
-8yvwjQ2ynu2yF6Hm4t0dnfBUZa4KP7SF7a1/L2sN005eXgxssHmMTB0B2NWyl6sI
-ahm/gPSo+fCb/dqBglJnfs+NMJ9fEbqEowkxtnEcAsg0PYIJrLW7jU2M6At6v3mp
-dUYBEqFuxiN2Cx+UmND6qxzc/h/bxEBbwTj/BQY42JVfS1Xk9DnA0F8IzxNWPz82
-DnjpfIYS5BsOfkb2aWGeqO6xbY3eOw6TxTUOcyTrQSBEC0SwHlnRbZ5t5BjM1xGD
-XquQbX5wZzoEgog4mcZ1D3EEFw1Awc1635nYtyVcydGfNa/9dJD8qHjQjpgz686F
-/QJ4/ivpsoxiFWl9nIgYxfzDcEdhWTvHNaoDbbouO1DrHBkxVpY=
-=NnIY
+iQIzBAEBCgAdFiEEaSPtB0AyltxVW0W9U6oww+9ge6QFAmscfAkACgkQU6oww+9g
+e6TQYA/+KvgOZVuZEC8zYZniGXvjLoQtzRGuSnR3XrmEwsK3b7jmaDFGYJDK3ZX1
+12UFWiHzaWY9v8A2kufzhgaZlaVgFuRtS8vcG9wxy8bT6lGOgIfJPrrIMVwz9XGf
+HoWBAssswu6doEXpe+Fe4WJGnrieIW3xqkDQfdY82i0ggFzQ+Oz3X7V6Z2DJw6zv
+TjzA1LE3iHf5ZKeeFTLKGQlTfxf1D0eH1yf0gqJetc3Y3hE5+CbeiqD+iJZOUkDj
+d0Dwt4JJm5Qs1QX7E+qEbEgAlzM2mNHMHSnwbV0GY+mHMAFCbH9VdqTRrteTP6Z2
+n9zakQdmeIoI08pXpTuO1oWOtRp27Hm5GaKAvk0kw0N6mXi7+zjY9ud4ZIA+3OaQ
+bqR5RiHSkVu8kN+Msuvd1WzezI0vlfgfFTENVmfal1B8pLpqvxZE9ujkDX66v5dY
+LaaJQ1g/1+pQWRDZW5ieG4trd5udyS4blrw3ypIQNyih96Wp/2D1S+jOMi1xAvxI
+0S9ISeuMXHQ0nQs9P0Jxl47Zxt60+BKjYRp6E2zBKT6H+eNLJOmRH5LyHlTZcfl1
+rIxbkw1EdJc8S5hgwvKwXaYMGnIpT1PVhgOe5E9n6qoIORWees89G2Dx07KUmoiI
+BvJdLRU4crsieVYrbdx7mJquTVl3ZU7mMkvNsbnl8wVgzg931N4=
+=zs8A
 -----END PGP SIGNATURE-----
