@@ -52,6 +52,24 @@ Description: FellowshipNAS home server role
  with mdadm and XFS, NFS sharing, snapshots, backups, health alerts, and a check
  that keeps the system on a kernel with a working ZFS module.
 
+Package: fellowship-nas
+Version: 0.5.1
+Architecture: all
+Maintainer: slackerchris <slackerchris@gmail.com>
+Installed-Size: 57
+Depends: fellowship-nas-tools (= 0.5.1), zfsutils-linux, zfs-dkms, zfs-zed, nfs-kernel-server, sanoid, smartmontools, msmtp, ca-certificates, cron, linux-image-amd64, linux-headers-amd64
+Filename: pool/main/f/fellowship-nas/fellowship-nas_0.5.1_all.deb
+Size: 7324
+MD5sum: c70dece293415a6ccb300ab8946e511f
+SHA1: b99a7f1b1ea436296f6b841b981155340ac7f6cc
+SHA256: 39d143c7f236b6833b89990a5258b8ef7507c6b55ca00fc9d67316ea006d85a5
+Section: admin
+Priority: optional
+Description: FellowshipNAS home server role
+ Everything the FellowshipNAS role needs: ZFS and its tools, traditional RAID
+ with mdadm and XFS, NFS sharing, snapshots, backups, health alerts, and a check
+ that keeps the system on a kernel with a working ZFS module.
+
 Package: fellowship-nas-smb
 Version: 0.3.0
 Architecture: all
@@ -97,6 +115,23 @@ Size: 2004
 MD5sum: 263dc720e746cb43947f73a34020cf29
 SHA1: 8ccb87f5e26ab8ecdff08190887a0339b82c83d8
 SHA256: a3b044563359225fa39e4cc060f3f1b036bd4c887a998b508418285ad196891a
+Section: admin
+Priority: optional
+Description: FellowshipNAS SMB sharing
+ Samba for FellowshipNAS shares, plus the discovery services that show the
+ server in Windows Network and in the macOS Finder.
+
+Package: fellowship-nas-smb
+Version: 0.5.1
+Architecture: all
+Maintainer: slackerchris <slackerchris@gmail.com>
+Installed-Size: 14
+Depends: fellowship-nas-tools (= 0.5.1), samba, wsdd2, avahi-daemon, tdb-tools
+Filename: pool/main/f/fellowship-nas-smb/fellowship-nas-smb_0.5.1_all.deb
+Size: 2000
+MD5sum: ff07c5075a77397cc7ca87cdbf46a1ad
+SHA1: 7ccc2738dbd86ea449defaa0a30dbeeb39353c99
+SHA256: 2c2e27e1adb87b80954d3d9ae65bb5f19c7dcb4463add13b4be69a6fb2f6c1b4
 Section: admin
 Priority: optional
 Description: FellowshipNAS SMB sharing
@@ -152,6 +187,25 @@ Size: 116480
 MD5sum: 53afc85c8f837c36c49571ba4834bae6
 SHA1: 45dc3f8e5f0f74a04608cd2e5b2d8e0d45297305
 SHA256: 75fd73d9315f9f28f05d5082f111cb0247f160d853926c8a146d6f5d0624e942
+Section: admin
+Priority: optional
+Description: FellowshipNAS command line tools
+ The fnas helper, which validates and carries out storage, sharing and
+ protection changes
+ for the FellowshipNAS web interface and for use over SSH, and the script that
+ sends every alert.
+
+Package: fellowship-nas-tools
+Version: 0.5.1
+Architecture: all
+Maintainer: slackerchris <slackerchris@gmail.com>
+Installed-Size: 529
+Depends: python3, util-linux, zfsutils-linux, mdadm, xfsprogs, mergerfs, snapraid, hd-idle, smartmontools, openssl, systemd, acl, passwd, grub-common, nftables, rsync
+Filename: pool/main/f/fellowship-nas-tools/fellowship-nas-tools_0.5.1_all.deb
+Size: 116660
+MD5sum: 8163c73d02f3deaad599fb5cd5c0ba7a
+SHA1: b55691a82084949b2574648de24e6f9e98826b8c
+SHA256: a1200f9b64d07cbe00cfa55580530f9b672e0a58a5f0720a7bfb737734f4073b
 Section: admin
 Priority: optional
 Description: FellowshipNAS command line tools
